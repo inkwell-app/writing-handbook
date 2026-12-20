@@ -97,6 +97,7 @@ Focused revision passes you can run on a draft in Inkwell.
 | [Script coverage](https://www.inkwell.software/skills/coverage?utm_source=github&utm_medium=referral&utm_campaign=writing_handbook&utm_id=github_writing_handbook&utm_source_platform=github&utm_content=directory_skill_coverage) | Get reader-style coverage on a draft |
 | [Pacing analysis](https://www.inkwell.software/skills/pacing-analysis?utm_source=github&utm_medium=referral&utm_campaign=writing_handbook&utm_id=github_writing_handbook&utm_source_platform=github&utm_content=directory_skill_pacing) | Find slow and rushed stretches |
 | [Subtext check](https://www.inkwell.software/skills/subtext-check?utm_source=github&utm_medium=referral&utm_campaign=writing_handbook&utm_id=github_writing_handbook&utm_source_platform=github&utm_content=directory_skill_subtext) | Find lines that say too much |
+| [Connect your AI assistant to Plot](https://www.inkwell.software/mcp?utm_source=github&utm_medium=referral&utm_campaign=writing_handbook&utm_id=github_writing_handbook&utm_source_platform=github&utm_content=directory_mcp) | Work on your script from Claude, ChatGPT, Gemini or Grok |
 | [Connect your AI provider](https://www.inkwell.software/resources/guides/byok-setup?utm_source=github&utm_medium=referral&utm_campaign=writing_handbook&utm_id=github_writing_handbook&utm_source_platform=github&utm_content=directory_byok) | Use your own model key |
 
 ### Look up a term

@@ -413,6 +413,13 @@
     "description": "Find lines that say too much"
   },
   {
+    "id": "mcp",
+    "section": "Run an AI pass",
+    "title": "Connect your AI assistant to Plot",
+    "url": "https://www.inkwell.software/mcp",
+    "description": "Work on your script from Claude, ChatGPT, Gemini or Grok"
+  },
+  {
     "id": "byok",
     "section": "Run an AI pass",
     "title": "Connect your AI provider",
